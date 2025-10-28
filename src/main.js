@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (idolInterval) clearInterval(idolInterval);// 이미 돌고 있던 시선 타이머가 있으면 멈춰라 
         idolInterval = setInterval(function () {//아이돌스피드(xx초) 마다  아래 괄호를 반복해라 = 아이돌 인터벌이 되
             isIdolLooking = Math.random() < 0.5// 절반의 확률로 참 거짓을 결정
-            idolImg.src = isIdolLooking ? "/src/img/1.jpg" : "/src/img/5.jpg";//조건 ? a:b >  조건이 참이면 a 거짓이면 b 아이돌이 루킹하면 a 돈루킹이면 b
+            idolImg.src = isIdolLooking ? "./src/img/idol1.jpg" : "./src/img/idol5.jpg";//조건 ? a:b >  조건이 참이면 a 거짓이면 b 아이돌이 루킹하면 a 돈루킹이면 b
         }, idolSpeed)
     }
 
@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (managerInterval) clearInterval(managerInterval);
         managerInterval = setInterval(function () {
             isManagerLooking = Math.random() < 0.4;
-            managerImg.src = isManagerLooking ? "/src/img/2.jpg" : "/src/img/3.jpg";
+            managerImg.src = isManagerLooking ? "./src/img/m2.jpg" : "./src/img/m3.jpg";
         }, managerSpeed);
     }
 
